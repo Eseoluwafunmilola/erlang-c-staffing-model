@@ -1,0 +1,11 @@
+# Keep secrets out of the repository
+.streamlit/secrets.toml
+app/.streamlit/secrets.toml
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Excel temporary files
+~$*.xlsx
